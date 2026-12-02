@@ -6,32 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Homework
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:a0978321828601a544c8@reading-board
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:HW: Literature Circle: Chapters 1-6 and Questions DUE TUESDAY 11/17
-DESCRIPTION:Chapters 1-6 and Questions DUE TUESDAY 11/17\nhttps://docs.goog
- le.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cdd2142339140e74dbb4@reading-board
-DTSTAMP:20261117T000000Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:HW: Music: P. 11 Juba\, Triple Meter Trip\, Humpty Dumpty.
-DESCRIPTION:P. 11 Juba\, Triple Meter Trip\, Humpty Dumpty.\nhttps://docs.g
- oogle.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a8e4ff2d57219d7ca4a6@reading-board
 DTSTAMP:20261118T000000Z
 DTSTART;VALUE=DATE:20261118
@@ -137,6 +111,20 @@ CATEGORIES:Homework
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f690d612ed0f97fb2531@reading-board
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:HW: Literature Circle: Chapters 12-16 and Questions DUE TUESDAY 12/
+ 1
+DESCRIPTION:Chapters 12-16 and Questions DUE TUESDAY 12/1\nhttps://docs.goo
+ gle.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
+URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
+ sVW9mPdq-Lpw/edit
+CATEGORIES:Homework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aa9c083aa9d85478742e@reading-board
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -144,6 +132,20 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:HW: Writing: Which Doesn’t Belong?
 DESCRIPTION:Which Doesn’t Belong?\nhttps://docs.google.com/presentation/d
  /1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
+URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
+ sVW9mPdq-Lpw/edit
+CATEGORIES:Homework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60c4390e8a83af4dba2f@reading-board
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:HW: Literature Circle: Chapters 17-20 and Questions DUE TUESDAY 12/
+ 8
+DESCRIPTION:Chapters 17-20 and Questions DUE TUESDAY 12/8\nhttps://docs.goo
+ gle.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
 URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
  sVW9mPdq-Lpw/edit
 CATEGORIES:Homework

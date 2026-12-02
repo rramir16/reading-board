@@ -1,15 +1,5 @@
 [
   {
-    "due": "2026-11-17",
-    "subject": "Literature Circle",
-    "text": "Chapters 1-6 and Questions DUE TUESDAY 11/17"
-  },
-  {
-    "due": "2026-11-17",
-    "subject": "Music",
-    "text": "P. 11 Juba, Triple Meter Trip, Humpty Dumpty."
-  },
-  {
     "due": "2026-11-18",
     "subject": "Math",
     "text": "Division Search"
@@ -51,7 +41,17 @@
   },
   {
     "due": "2026-12-01",
+    "subject": "Literature Circle",
+    "text": "Chapters 12-16 and Questions DUE TUESDAY 12/1"
+  },
+  {
+    "due": "2026-12-01",
     "subject": "Writing",
     "text": "Which Doesn\u2019t Belong?"
+  },
+  {
+    "due": "2026-12-08",
+    "subject": "Literature Circle",
+    "text": "Chapters 17-20 and Questions DUE TUESDAY 12/8"
   }
 ]
