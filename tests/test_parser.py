@@ -291,5 +291,22 @@ class GradeLabelWithoutColonTests(unittest.TestCase):
         self.assertIn(("2026-11-19", "Music", "5th: The note “D” songs"), self.parse(None))
 
 
+class MistypedHeaderDateTests(unittest.TestCase):
+    """Deck of 12/3: the week of 11/30 has "THURSDAY 12/2" and "FRIDAY 12/3"."""
+
+    GRID = pathlib.Path(__file__).parent / "fixtures" / "deck-bbox-2026-12-03.html"
+
+    def tearDown(self):
+        h.GRADE = None
+
+    def test_weekday_and_week_of_win_over_mistyped_date(self):
+        h.GRADE = "4th"
+        got = [(a["due"], a["subject"], a["text"])
+               for a in h.parse_bbox(self.GRID.read_text(encoding="utf-8"), today=dt.date(2026, 12, 3))]
+        self.assertIn(("2026-12-03", "Writing", "Improving TS"), got)
+        self.assertNotIn(("2026-12-02", "Writing", "Improving TS"), got)
+        self.assertIn(("2026-11-30", "Math", "Fractions Worksheet"), got)
+
+
 if __name__ == "__main__":
     unittest.main()

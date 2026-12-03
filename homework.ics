@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Homework
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:a8e4ff2d57219d7ca4a6@reading-board
-DTSTAMP:20261118T000000Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:HW: Math: Division Search
-DESCRIPTION:Division Search\nhttps://docs.google.com/presentation/d/1381vHf
- tL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:6816bc351061806d46d9@reading-board
 DTSTAMP:20261123T000000Z
 DTSTART;VALUE=DATE:20261123
@@ -132,6 +119,19 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:HW: Writing: Which Doesn’t Belong?
 DESCRIPTION:Which Doesn’t Belong?\nhttps://docs.google.com/presentation/d
  /1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
+URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
+ sVW9mPdq-Lpw/edit
+CATEGORIES:Homework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6aa4af93d89558b391d3@reading-board
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:HW: Writing: Improving TS
+DESCRIPTION:Improving TS\nhttps://docs.google.com/presentation/d/1381vHftL6
+ aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
 URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
  sVW9mPdq-Lpw/edit
 CATEGORIES:Homework

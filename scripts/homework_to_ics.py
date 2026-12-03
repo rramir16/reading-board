@@ -323,7 +323,10 @@ def parse_bbox(xml_text, today=None):
 
         columns = []
         for xc, date, wd, hy0, hy1 in headers:
-            if date is None and week_monday is not None and wd is not None:
+            if week_monday is not None and wd is not None and (
+                    date is None or date.weekday() != wd):
+                # Fill a blank header, or fix a typo like "THURSDAY 12/2"
+                # in the week of 11/30: the weekday and "Week of" agree.
                 date = week_monday + dt.timedelta(days=wd)
             if date is not None:
                 columns.append((xc, date, hy0))
