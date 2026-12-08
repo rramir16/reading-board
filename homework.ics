@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Homework
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:6816bc351061806d46d9@reading-board
-DTSTAMP:20261123T000000Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:HW: Writing: Zitkala-Sa Adding Supporting Details
-DESCRIPTION:Zitkala-Sa Adding Supporting Details\nhttps://docs.google.com/p
- resentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:b9664d4f4f363a332438@reading-board
 DTSTAMP:20261124T000000Z
 DTSTART;VALUE=DATE:20261124
