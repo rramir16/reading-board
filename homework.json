@@ -1,10 +1,5 @@
 [
   {
-    "due": "2026-11-24",
-    "subject": "Literature Circle",
-    "text": "Chapters 7-11 and Questions DUE TUESDAY 11/24"
-  },
-  {
     "due": "2026-11-25",
     "subject": null,
     "text": "NO SCHOOL"
@@ -63,5 +58,10 @@
     "due": "2026-12-08",
     "subject": "Literature Circle",
     "text": "Chapters 17-20 and Questions DUE TUESDAY 12/8"
+  },
+  {
+    "due": "2026-12-08",
+    "subject": "Vocab",
+    "text": "Lesson 6D"
   }
 ]

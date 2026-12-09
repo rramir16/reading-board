@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Homework
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:b9664d4f4f363a332438@reading-board
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20261124
-DTEND;VALUE=DATE:20261125
-SUMMARY:HW: Literature Circle: Chapters 7-11 and Questions DUE TUESDAY 11/2
- 4
-DESCRIPTION:Chapters 7-11 and Questions DUE TUESDAY 11/24\nhttps://docs.goo
- gle.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:8833a51509446172faf4@reading-board
 DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20261125
@@ -172,6 +158,19 @@ SUMMARY:HW: Literature Circle: Chapters 17-20 and Questions DUE TUESDAY 12/
  8
 DESCRIPTION:Chapters 17-20 and Questions DUE TUESDAY 12/8\nhttps://docs.goo
  gle.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
+URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
+ sVW9mPdq-Lpw/edit
+CATEGORIES:Homework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb75a104d7603423bee4@reading-board
+DTSTAMP:20261208T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:HW: Vocab: Lesson 6D
+DESCRIPTION:Lesson 6D\nhttps://docs.google.com/presentation/d/1381vHftL6aBW
+ DcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
 URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
  sVW9mPdq-Lpw/edit
 CATEGORIES:Homework
