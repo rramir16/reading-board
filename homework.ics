@@ -6,19 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Homework
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-UID:8833a51509446172faf4@reading-board
-DTSTAMP:20261125T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:HW: NO SCHOOL
-DESCRIPTION:NO SCHOOL\nhttps://docs.google.com/presentation/d/1381vHftL6aBW
- DcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
-URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
- sVW9mPdq-Lpw/edit
-CATEGORIES:Homework
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:58d733425118067a7630@reading-board
 DTSTAMP:20261126T000000Z
 DTSTART;VALUE=DATE:20261126
@@ -171,6 +158,19 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:HW: Vocab: Lesson 6D
 DESCRIPTION:Lesson 6D\nhttps://docs.google.com/presentation/d/1381vHftL6aBW
  DcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
+URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
+ sVW9mPdq-Lpw/edit
+CATEGORIES:Homework
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84a261b954b08826ee06@reading-board
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:HW: Literature Circle: Complete Book and Questions DUE FRIDAY 12/11
+DESCRIPTION:Complete Book and Questions DUE FRIDAY 12/11\nhttps://docs.goog
+ le.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMlsVW9mPdq-Lpw/edit
 URL:https://docs.google.com/presentation/d/1381vHftL6aBWDcsJ-fN1iB8jrZOLwMl
  sVW9mPdq-Lpw/edit
 CATEGORIES:Homework
