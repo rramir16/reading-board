@@ -1,15 +1,5 @@
 [
   {
-    "due": "2026-11-30",
-    "subject": "Math",
-    "text": "Fractions Worksheet"
-  },
-  {
-    "due": "2026-11-30",
-    "subject": "Writing",
-    "text": "Subjects, Titles, and Brands"
-  },
-  {
     "due": "2026-12-01",
     "subject": "Literature Circle",
     "text": "Chapters 12-16 and Questions DUE TUESDAY 12/1"
@@ -58,5 +48,15 @@
     "due": "2026-12-14",
     "subject": "Reading",
     "text": "Snowman"
+  },
+  {
+    "due": "2026-12-15",
+    "subject": "Math",
+    "text": "Complete Mystery Math"
+  },
+  {
+    "due": "2026-12-15",
+    "subject": "Reading",
+    "text": "The Winter Games"
   }
 ]
