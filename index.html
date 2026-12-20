@@ -20,6 +20,8 @@
     --panel-bg:transparent; --panel-bd:transparent;
     position:relative; width:100%; height:100%;
     min-height:300px; overflow:hidden;
+    box-sizing:border-box; border-radius:16px;
+    background:var(--panel-bg); border:1px solid var(--panel-bd);
   }
   /* ---- palette: dark ---- */
   #rp-host.rp-dark{
@@ -33,22 +35,35 @@
   #rp-host.rp-card{ --panel-bg:rgba(0,0,0,.035); --panel-bd:rgba(0,0,0,.09); }
   #rp-host.rp-dark.rp-card{ --panel-bg:rgba(8,16,22,.78); --panel-bd:rgba(255,255,255,.10); }
 
-  #rp-stage{
-    position:absolute; top:50%; left:50%;
+  /* The header is pinned to the top of the tile at one fixed size. It sits
+     outside the scaled block on purpose: finishing a book changes how tall
+     the lists are, and the header must not move or resize when it does. */
+  #rp-head{
+    position:absolute; top:0; left:50%;
     width:420px; margin-left:-210px;
-    transform-origin:center center;
+    box-sizing:border-box; padding:16px 20px 0;
+    transform-origin:top center;
+    color:var(--fg);
+    font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+
+  /* whatever height the header leaves; fit() sets its top edge */
+  #rp-stage{
+    position:absolute; left:0; right:0; bottom:0;
+    overflow:hidden;
   }
 
   #rp-panel{
-    width:100%; box-sizing:border-box;
-    padding:16px 20px 14px; border-radius:16px;
-    background:var(--panel-bg); border:1px solid var(--panel-bd);
+    position:absolute; top:0; left:50%;
+    width:420px; margin-left:-210px;
+    box-sizing:border-box; padding:0 20px 14px;
     color:var(--fg);
     font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     display:flex; flex-direction:column;
+    transform-origin:top center;
   }
 
-  #rp-panel .eyebrow{
+  #rp-head .eyebrow{
     font-size:9px; letter-spacing:.20em; text-transform:uppercase;
     color:var(--faint); font-weight:700; margin:0 0 9px;
   }
@@ -133,13 +148,15 @@
 </style>
 
 <div id="rp-host">
+  <div id="rp-head">
+    <p class="eyebrow">Rey&rsquo;s Chapter Reading</p>
+    <div class="tally">
+      <span class="num" id="rp-num">0</span>
+      <span class="cap">Books<i>finished</i></span>
+    </div>
+  </div>
   <div id="rp-stage">
     <div id="rp-panel">
-      <p class="eyebrow">Rey&rsquo;s Chapter Reading</p>
-      <div class="tally">
-        <span class="num" id="rp-num">0</span>
-        <span class="cap">Books<i>finished</i></span>
-      </div>
       <div id="rp-art"></div>
       <div id="rp-lists"></div>
     </div>
@@ -385,18 +402,33 @@ var BOOKS = [
   }
 
   function fit(){
+    var head  = document.getElementById("rp-head");
     var stage = document.getElementById("rp-stage");
-    // measure the tile at its natural height, whatever the list length
-    stage.style.transform = "none";
-    var H = stage.offsetHeight;
-    stage.style.marginTop = (-H / 2) + "px";
+    var panel = document.getElementById("rp-panel");
 
     var box = document.getElementById("rp-host").getBoundingClientRect();
     var w = box.width  || window.innerWidth;
     var h = box.height || window.innerHeight;
     if(h < 60) h = window.innerHeight;
 
-    stage.style.transform = "scale(" + Math.min(w / 420, h / H) + ")";
+    // The header keeps one size. It gives way only for a tile narrower than
+    // the 420px layout, never for the length of the lists underneath it, and
+    // it never zooms past 100% when the board happens to be nearly empty.
+    var hs = Math.min(1, w / 420);
+    head.style.transform = "scale(" + hs + ")";
+    var headH = head.offsetHeight * hs;
+    stage.style.top = headH + "px";
+
+    // the art and the lists share whatever height is left
+    panel.style.transform = "none";
+    var H = panel.offsetHeight;
+    var avail = Math.max(h - headH, 1);
+    var s = Math.min(w / 420, avail / H);
+
+    panel.style.transform = "scale(" + s + ")";
+    // centre the block in the leftover space, so a short list does not leave
+    // the tile looking top-heavy
+    panel.style.top = Math.max(0, (avail - H * s) / 2) + "px";
   }
 
   var shownDay = rotationDay();
